@@ -8,15 +8,33 @@ Kazi researches a subject before you start the work that depends on it. It plans
 
 ### Requirements
 
-- Claude Code 2.1.271 or later
-- [uv](https://docs.astral.sh/uv/), which runs the two Python scripts and installs what they need
+- Claude Code 2.1.271 or later. Check with `claude --version`.
+- [uv](https://docs.astral.sh/uv/), which runs the two Python scripts and installs what they need.
+
+Install uv on Windows:
+
+```powershell
+winget install --id=astral-sh.uv -e
+```
+
+Install uv on macOS or Linux:
+
+```sh
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+Open a new terminal afterwards and check with `uv --version`.
 
 ### Install
 
-```
+Run these in a terminal, not in a chat with Claude:
+
+```sh
 claude plugin marketplace add bluetalx/user-skills
 claude plugin install kazi@user-skills
 ```
+
+If the terminal does not know the command `claude`, which can happen when you only have the desktop app, [install Claude Code for the terminal](https://code.claude.com/docs/en/setup) first. The plugin then also works in local sessions of the desktop app and in VS Code on the same computer.
 
 ### Use
 
@@ -33,6 +51,22 @@ Kazi first asks about the work, then how to run:
 - `auto`: kazi asks nothing after the first questions and reports at the end.
 
 It writes two folders into the folder you choose: `sources/`, the saved pages, and `references/`, an `index.md` and one reference for each topic. Read `index.md` first.
+
+### Update or remove
+
+Updates do not come by themselves. To get the newest version:
+
+```sh
+claude plugin update kazi@user-skills
+```
+
+To remove it:
+
+```sh
+claude plugin uninstall kazi@user-skills
+```
+
+Start a new session after either one. Your `sources/` and `references/` folders stay where they are.
 
 ### Good to know
 
