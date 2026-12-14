@@ -54,9 +54,10 @@ It writes two folders into the folder you choose: `sources/`, the saved pages, a
 
 ### Update or remove
 
-Updates do not come by themselves. To get the newest version:
+Updates do not come by themselves. To get the newest version, run both commands in this order:
 
 ```sh
+claude plugin marketplace update user-skills
 claude plugin update kazi@user-skills
 ```
 
