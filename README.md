@@ -74,3 +74,7 @@ Start a new session after either one. Your `sources/` and `references/` folders 
 - The writers read every saved source in full, so a wide subject uses many tokens. You can set a ceiling in KB at the start.
 - Pages that need a login or JavaScript cannot be saved by the script. You can save such a page by hand and give kazi the HTML file.
 - The saved sources are copies of other people's pages. Check their terms before you publish them.
+
+## License
+
+[MIT](LICENSE)
