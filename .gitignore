@@ -1,0 +1,10 @@
+# Local files
+log/
+
+# Windows folder settings
+desktop.ini
+Thumbs.db
+
+# Python environments and caches
+.venv/
+__pycache__/

@@ -1,0 +1,12 @@
+{
+  "name": "user-skills",
+  "owner": { "name": "bluetalx" },
+  "description": "Skills for Claude Code.",
+  "plugins": [
+    {
+      "name": "kazi",
+      "source": "./kazi",
+      "description": "Research with saved sources, before the work that depends on it."
+    }
+  ]
+}
